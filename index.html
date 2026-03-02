@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Collector - Canvas Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Space Collector</h1>
+        <p>Scor: <span id="scoreVal">0</span></p>
+        <canvas id="gameCanvas" width="600" height="400"></canvas>
+       <div class="controls">
+    <button onclick="startGame()">Start Joc</button>
+    <button id="pauseBtn" onclick="togglePause()" style="background: #f39c12;">Pauză</button>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
